@@ -1,0 +1,18 @@
+name: fxa
+description: "An SDK for integration with FXA AI Studio for Dart and Flutter projects."
+version: 0.0.1
+homepage: https://fxa.app
+repository: https://github.com/olutter/fxa
+topics:
+ - ai
+ - fxa
+
+environment:
+  sdk: ">=2.12.0 <4.0.0"
+
+dependencies:
+  grpc: ^4.1.0
+
+dev_dependencies:
+  test: ^1.26.0
+  lints: ^6.0.0
