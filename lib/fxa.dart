@@ -26,4 +26,4 @@ part 'src/models/price.dart';
 part 'src/models/task.dart';
 part 'src/models/token.dart';
 
-part 'src/api.dart';
+part 'src/client.dart';
