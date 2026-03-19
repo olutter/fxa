@@ -1,1 +1,1 @@
-An SDK for integration with FXA AI Studio for Dart and Flutter projects.
+A library to interact with FXA AI servers for Voice Change, Text to Speech and others.
